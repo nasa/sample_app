@@ -27,7 +27,7 @@
 
 /* Development Build Macro Definitions */
 
-#define SAMPLE_APP_BUILD_NUMBER   1
+#define SAMPLE_APP_BUILD_NUMBER   2
 #define SAMPLE_APP_BUILD_BASELINE "v7.0.2"
 #define SAMPLE_APP_BUILD_CODENAME "Draco" /**< @brief: Development: Code name for the current build */
 
